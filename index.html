@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>实验十：定时器轮播图</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            padding: 20px;
+            background: #f0f2f5;
+            font-family: "Microsoft Yahei", sans-serif;
+        }
+        .carousel-row {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 30px;
+        }
+        .carousel-wrap {
+            width: 30%;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            overflow: hidden;
+            background: #fff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .carousel-title {
+            text-align: center;
+            padding: 10px;
+            background: #eee;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        .carousel {
+            width: 100%;
+            height: 200px;
+            overflow: hidden;
+            position: relative;
+        }
+        .carousel-inner {
+            display: flex;
+            height: 100%;
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 500%;
+            transition: left 0.1s linear;
+        }
+        .carousel img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+<!-- 第一行 -->
+<div class="carousel-row">
+    <div class="carousel-wrap">
+        <div class="carousel-title">主题1-校园风光</div>
+        <div class="carousel"><div class="carousel-inner">
+            <img src="1.jpg"><img src="2.jpg"><img src="3.jpg"><img src="4.jpg"><img src="5.jpg">
+        </div></div>
+    </div>
+    <div class="carousel-wrap">
+        <div class="carousel-title">主题2-建筑风景</div>
+        <div class="carousel"><div class="carousel-inner">
+            <img src="6.jpg"><img src="7.jpg"><img src="8.jpg"><img src="9.jpg"><img src="10.jpg">
+        </div></div>
+    </div>
+    <div class="carousel-wrap">
+        <div class="carousel-title">主题3-生活日常</div>
+        <div class="carousel"><div class="carousel-inner">
+            <img src="11.jpg"><img src="12.jpg"><img src="13.jpg"><img src="14.jpg"><img src="15.jpg">
+        </div></div>
+    </div>
+</div>
+
+<!-- 第二行 -->
+<div class="carousel-row">
+    <div class="carousel-wrap">
+        <div class="carousel-title">主题4-美食分享</div>
+        <div class="carousel"><div class="carousel-inner">
+            <img src="16.jpg"><img src="17.jpg"><img src="18.jpg"><img src="19.jpg"><img src="20.jpg">
+        </div></div>
+    </div>
+    <div class="carousel-wrap">
+        <div class="carousel-title">主题5-自然风光</div>
+        <div class="carousel"><div class="carousel-inner">
+            <img src="21.jpg"><img src="22.jpg"><img src="23.jpg"><img src="24.jpg"><img src="25.jpg">
+        </div></div>
+    </div>
+    <div class="carousel-wrap">
+        <div class="carousel-title">主题6-街景随拍</div>
+        <div class="carousel"><div class="carousel-inner">
+            <img src="26.jpg"><img src="27.jpg"><img src="28.jpg"><img src="29.jpg"><img src="30.jpg">
+        </div></div>
+    </div>
+</div>
+
+<!-- 第三行 -->
+<div class="carousel-row">
+    <div class="carousel-wrap">
+        <div class="carousel-title">主题7-静物特写</div>
+        <div class="carousel"><div class="carousel-inner">
+            <img src="31.jpg"><img src="32.jpg"><img src="33.jpg"><img src="34.jpg"><img src="35.jpg">
+        </div></div>
+    </div>
+    <div class="carousel-wrap">
+        <div class="carousel-title">主题8-校外美食</div>
+        <div class="carousel"><div class="carousel-inner">
+            <img src="36.jpg"><img src="37.jpg"><img src="38.jpg"><img src="39.jpg"><img src="40.jpg">
+        </div></div>
+    </div>
+    <div class="carousel-wrap">
+        <div class="carousel-title">主题9-校园活动</div>
+        <div class="carousel"><div class="carousel-inner">
+            <img src="41.jpg"><img src="42.jpg"><img src="43.jpg"><img src="44.jpg"><img src="45.jpg">
+        </div></div>
+    </div>
+</div>
+
+<!-- 引入外部JS文件 -->
+<script src="lab10-119.js"></script>
+</body>
+</html>
